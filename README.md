@@ -22,6 +22,72 @@
 
 ---
 
+## 🎨 Weby na míru — ukázky mých prací
+
+<div align="center">
+
+### 💼 Chcete takový web i pro svůj byznys? Ozvěte se!
+**Moderní, rychlý a responzivní web na míru — od návrhu po nasazení.**
+
+[![Napsat e-mail](https://img.shields.io/badge/✉️_Napsat_nabídku-sedlak.jaku11@gmail.com-10B981?style=for-the-badge)](mailto:sedlak.jaku11@gmail.com?subject=Poptávka%20webu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jakub_Sedlák-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jakub-sedl%C3%A1k-22861541a)
+
+<br />
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://restaurace-familie.kubkic.fun"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Frestaurace-familie.kubkic.fun?w=600&h=380" alt="Restaurace Familie" width="100%" /></a><br />
+      <b>🍽️ Restaurace Familie</b><br />
+      <a href="https://restaurace-familie.kubkic.fun">Otevřít web →</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://pekarstvi-u-pichu.kubkic.fun"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fpekarstvi-u-pichu.kubkic.fun?w=600&h=380" alt="Pekařství U Pichů" width="100%" /></a><br />
+      <b>🥐 Pekařství U Pichů</b><br />
+      <a href="https://pekarstvi-u-pichu.kubkic.fun">Otevřít web →</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://jidelna-svetozor.kubkic.fun"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fjidelna-svetozor.kubkic.fun?w=600&h=380" alt="Jídelna Světozor" width="100%" /></a><br />
+      <b>🍲 Jídelna Světozor</b><br />
+      <a href="https://jidelna-svetozor.kubkic.fun">Otevřít web →</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://carset-vyskov.kubkic.fun"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fcarset-vyskov.kubkic.fun?w=600&h=380" alt="Carset Vyškov" width="100%" /></a><br />
+      <b>🚗 Carset Vyškov</b><br />
+      <a href="https://carset-vyskov.kubkic.fun">Otevřít web →</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://autoskola-top.kubkic.fun"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fautoskola-top.kubkic.fun?w=600&h=380" alt="Autoškola Top" width="100%" /></a><br />
+      <b>🚦 Autoškola Top</b><br />
+      <a href="https://autoskola-top.kubkic.fun">Otevřít web →</a>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://autovtopu.kubkic.fun"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fautovtopu.kubkic.fun?w=600&h=380" alt="Auto v TOPu" width="100%" /></a><br />
+      <b>🏁 Auto v TOPu</b><br />
+      <a href="https://autovtopu.kubkic.fun">Otevřít web →</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://bubbleburger.kubkic.fun"><img src="https://s0.wp.com/mshots/v1/https%3A%2F%2Fbubbleburger.kubkic.fun?w=600&h=380" alt="Bubble Burger" width="100%" /></a><br />
+      <b>🍔 Bubble Burger</b><br />
+      <a href="https://bubbleburger.kubkic.fun">Otevřít web →</a>
+    </td>
+    <td align="center" colspan="2">
+      <br /><b>🚀 Váš web může být další!</b><br /><br />
+      <a href="mailto:sedlak.jaku11@gmail.com?subject=Poptávka%20webu">Napište mi →</a>
+    </td>
+  </tr>
+</table>
+
+<sub>Náhledy se generují automaticky — při prvním načtení se mohou zobrazit se zpožděním.</sub>
+
+</div>
+
+---
+
 ## 🌟 Klíčové vlastnosti
 
 - 🌌 **Deep Space OLED 3D Canvas:** Interaktivní Three.js vizualizace na pozadí reagující na pohyb myši a scrollování s particle efekty.

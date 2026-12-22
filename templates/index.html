@@ -45,6 +45,7 @@
   <link rel="stylesheet" href="{{ url_for('static', filename='css/components.css') }}" />
   <link rel="stylesheet" href="{{ url_for('static', filename='css/glassmorphism.css') }}" />
   <link rel="stylesheet" href="{{ url_for('static', filename='css/terminal.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/websites.css') }}" />
   <link rel="stylesheet" href="{{ url_for('static', filename='css/responsive.css') }}" />
 
   <!-- === CDN: Three.js + GSAP + Plugins === -->
@@ -398,6 +399,7 @@
 
         <ul class="site-nav__links" id="nav-links">
           <li><a href="#projects" class="site-nav__link">Projekty</a></li>
+          <li><a href="#websites" class="site-nav__link">Weby</a></li>
           <li><a href="#about" class="site-nav__link">O mně</a></li>
           <li><a href="#dual-drive" class="site-nav__link">Filosofie</a></li>
           <li><a href="#contact" class="site-nav__link">Kontakt</a></li>
@@ -665,6 +667,68 @@
           margin-top: 0.5rem;
           letter-spacing: 0.05em;
         "></p>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ===================================================================
+       WEBY NA MÍRU — galerie živých ukázek
+  ==================================================================== -->
+  {% set sites = [
+    {'name': 'Restaurace Familie', 'host': 'restaurace-familie', 'tag': 'Gastro', 'icon': '🍽️', 'desc': 'Elegantní web restaurace s menu a rezervacemi.'},
+    {'name': 'Pekařství U Pichů', 'host': 'pekarstvi-u-pichu', 'tag': 'Pekárna', 'icon': '🥐', 'desc': 'Útulný web rodinné pekárny s nabídkou produktů.'},
+    {'name': 'Jídelna Světozor', 'host': 'jidelna-svetozor', 'tag': 'Jídelna', 'icon': '🍲', 'desc': 'Přehledný týdenní jídelníček a kontakty.'},
+    {'name': 'Carset Vyškov', 'host': 'carset-vyskov', 'tag': 'Autoservis', 'icon': '🚗', 'desc': 'Prezentace služeb autoservisu s důrazem na důvěru.'},
+    {'name': 'Autoškola Top', 'host': 'autoskola-top', 'tag': 'Autoškola', 'icon': '🚦', 'desc': 'Kurzy, ceník a online přihlášení nových žáků.'},
+    {'name': 'Auto v TOPu', 'host': 'autovtopu', 'tag': 'Autobazar', 'icon': '🏁', 'desc': 'Moderní prezentace nabídky vozidel.'},
+    {'name': 'Bubble Burger', 'host': 'bubbleburger', 'tag': 'Fast food', 'icon': '🍔', 'desc': 'Výrazný, svižný web burgerárny.'}
+  ] %}
+  <section id="websites" aria-labelledby="websites-heading">
+    <div class="container">
+
+      <header class="section-heading">
+        <div class="section-heading__eyebrow">Weby na míru</div>
+        <h2 id="websites-heading" class="section-heading__title">
+          Weby, které <span class="text-gradient">přivádějí zákazníky</span>
+        </h2>
+        <p class="section-heading__subtitle">
+          Živé ukázky mých prací pro české podniky. Klikněte a prohlédněte si je naostro.
+        </p>
+      </header>
+
+      <div class="sites-grid">
+        {% for s in sites %}
+        <a class="site-card" href="https://{{ s.host }}.kubkic.fun" target="_blank" rel="noopener noreferrer"
+           aria-label="Otevřít web {{ s.name }}">
+          <div class="site-card__bar" aria-hidden="true">
+            <i></i><i></i><i></i>
+            <span class="site-card__url">{{ s.host }}.kubkic.fun</span>
+          </div>
+          <div class="site-card__preview">
+            <div class="site-card__placeholder" aria-hidden="true">{{ s.icon }}</div>
+            <iframe data-src="https://{{ s.host }}.kubkic.fun" title="Náhled webu {{ s.name }}"
+                    loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+            <span class="site-card__open">Otevřít web ↗</span>
+          </div>
+          <div class="site-card__body">
+            <span class="site-card__tag">{{ s.tag }}</span>
+            <h3 class="site-card__title">{{ s.name }}</h3>
+            <p class="site-card__desc">{{ s.desc }}</p>
+          </div>
+        </a>
+        {% endfor %}
+      </div>
+
+      <div class="sites-cta">
+        <h3>Chcete takový web i pro svůj byznys?</h3>
+        <p>Navrhnu, naprogramuji a nasadím moderní web na míru — rychlý, responzivní a připravený získávat zákazníky.</p>
+        <div class="sites-cta__perks">
+          <span>⚡ Rychlé načítání</span><span>📱 Mobile-first</span><span>🎨 Unikátní design</span><span>🚀 Nasazení do pár dní</span>
+        </div>
+        <a href="#contact" class="btn btn--primary">Nezávazná poptávka →</a>
       </div>
 
     </div>
@@ -1043,6 +1107,7 @@
   <script src="{{ url_for('static', filename='js/modal.js') }}"></script>
 
   <!-- Hlavní inicializátor (terminal, cursor, nav) -->
+  <script src="{{ url_for('static', filename='js/websites.js') }}"></script>
   <script src="{{ url_for('static', filename='js/main.js') }}"></script>
 
 </body>
