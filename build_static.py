@@ -24,6 +24,11 @@ def build():
     print("[2/5] Kopírování statických souborů (CSS, JS, Assets)...")
     shutil.copytree(STATIC_DIR, DIST_DIR / "static")
 
+    # SEO soubory a favicon přímo do kořenového adresáře dist/
+    shutil.copy2(STATIC_DIR / "sitemap.xml", DIST_DIR / "sitemap.xml")
+    shutil.copy2(STATIC_DIR / "robots.txt", DIST_DIR / "robots.txt")
+    shutil.copy2(STATIC_DIR / "assets" / "favicon.svg", DIST_DIR / "favicon.svg")
+
     print("[3/5] Načítání portfolio_data.json...")
     with open(DATA_FILE, encoding="utf-8") as f:
         data = json.load(f)

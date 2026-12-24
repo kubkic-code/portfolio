@@ -5,39 +5,50 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- === SEO & Metatagy === -->
-  <title>Jakub Sedlák | Python Developer, AI Integrator & Hardware Automation</title>
-  <meta name="description" content="Portfolio Jakuba Sedláka — Python Developer, AI Integrator a Automation Engineer. Specializace na robustní web scraping, LLM systémy, ESP32 IoT a asynchronní architektury." />
-  <meta name="keywords" content="Python Developer, AI Integrator, Hardware Automation, web scraping, Flask, Playwright, LLM integrace, ESP32, kubkic-code, portfolio" />
-  <meta name="author" content="Jakub Sedlák" />
+  <title>kubkic | Jakub Sedlák — Weby na míru, Python &amp; AI Automatizace</title>
+  <meta name="description" content="kubkic — portfolio Jakuba Sedláka. Tvorba moderních webů na míru, Python vývoj, web scraping, AI integrace a IoT automatizace (ESP32). Ukázky projektů a kontakt." />
+  <meta name="keywords" content="kubkic, kubkic.fun, Jakub Sedlák, tvorba webů, weby na míru, Python Developer, AI Integrator, Hardware Automation, web scraping, Flask, Playwright, LLM integrace, ESP32, kubkic-code, portfolio" />
+  <meta name="author" content="Jakub Sedlák (kubkic)" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#030712" />
-  <link rel="canonical" href="https://kubkic.dev" />
+  <link rel="canonical" href="https://kubkic.fun/" />
 
   <!-- === Open Graph (Facebook, LinkedIn, Discord, Telegram) === -->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://kubkic.dev" />
-  <meta property="og:site_name" content="Jakub Sedlák | kubkic.dev" />
-  <meta property="og:title" content="Jakub Sedlák | Python Developer, AI Integrator & Hardware Automation" />
-  <meta property="og:description" content="Stavím vysoce efektivní nástroje pro web scraping, AI integraci a hardware automatizaci. Code. Automate. Compete." />
-  <meta property="og:image" content="/static/assets/images/og-image.jpg" />
-  <meta property="og:image:secure_url" content="/static/assets/images/og-image.jpg" />
+  <meta property="og:url" content="https://kubkic.fun/" />
+  <meta property="og:site_name" content="kubkic" />
+  <meta property="og:title" content="kubkic | Jakub Sedlák — Weby na míru, Python &amp; AI Automatizace" />
+  <meta property="og:description" content="kubkic — portfolio Jakuba Sedláka. Tvorba moderních webů na míru, Python vývoj, web scraping, AI integrace a IoT automatizace (ESP32)." />
+  <meta property="og:image" content="https://kubkic.fun/static/assets/images/og-image.jpg" />
+  <meta property="og:image:secure_url" content="https://kubkic.fun/static/assets/images/og-image.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Jakub Sedlák — Python Developer & AI Engineer Portfolio Preview" />
+  <meta property="og:image:width" content="1376" />
+  <meta property="og:image:height" content="768" />
+  <meta property="og:image:alt" content="kubkic — portfolio Jakuba Sedláka" />
   <meta property="og:locale" content="cs_CZ" />
 
   <!-- === Twitter Cards === -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:url" content="https://kubkic.dev" />
-  <meta name="twitter:title" content="Jakub Sedlák | Python Developer, AI Integrator & Hardware Automation" />
-  <meta name="twitter:description" content="Stavím vysoce efektivní nástroje pro web scraping, AI integraci a hardware automatizaci. Code. Automate. Compete." />
-  <meta name="twitter:image" content="/static/assets/images/og-image.jpg" />
-  <meta name="twitter:image:alt" content="Jakub Sedlák — Python Developer & AI Engineer Portfolio Preview" />
+  <meta name="twitter:url" content="https://kubkic.fun/" />
+  <meta name="twitter:title" content="kubkic | Jakub Sedlák — Weby na míru, Python &amp; AI Automatizace" />
+  <meta name="twitter:description" content="kubkic — portfolio Jakuba Sedláka. Tvorba moderních webů na míru, Python vývoj, web scraping, AI integrace a IoT automatizace (ESP32)." />
+  <meta name="twitter:image" content="https://kubkic.fun/static/assets/images/og-image.jpg" />
+  <meta name="twitter:image:alt" content="kubkic — portfolio Jakuba Sedláka" />
   <meta name="twitter:creator" content="@kubkic" />
 
-  <!-- Favicon placeholder -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+  <!-- === Strukturovaná data (JSON-LD WebSite) === -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "kubkic",
+    "alternateName": ["kubkic.fun"],
+    "url": "https://kubkic.fun/"
+  }
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='assets/favicon.svg') }}" />
 
   <!-- === Styly === -->
   <link rel="stylesheet" href="{{ url_for('static', filename='css/variables.css') }}" />
@@ -167,6 +178,17 @@
       line-height: 1.05;
       font-size: clamp(3rem, 8vw, 6rem);
       filter: drop-shadow(0 2px 24px rgba(99,102,241,0.55)) drop-shadow(0 1px 8px rgba(0,0,0,0.9));
+    }
+
+    .hero__brand {
+      display: block;
+      margin-top: var(--space-3);
+      font-family: var(--font-mono);
+      font-size: clamp(0.95rem, 2vw, 1.25rem);
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--color-text-secondary);
+      line-height: 1.3;
     }
 
     .hero__tagline {
@@ -393,8 +415,8 @@
   <nav class="site-nav" role="navigation" aria-label="Hlavní navigace">
     <div class="container">
       <div class="site-nav__inner">
-        <a href="#hero" class="site-nav__logo" aria-label="Jakub Sedlák — úvod">
-          kubkic<span>.</span>dev
+        <a href="#hero" class="site-nav__logo" aria-label="kubkic — Jakub Sedlák, úvod">
+          kubkic<span>.</span>fun
         </a>
 
         <ul class="site-nav__links" id="nav-links">
@@ -439,6 +461,7 @@
         <!-- Hlavní nadpis H1 -->
         <h1 id="hero-name">
           <span class="hero__name">{{ author.name }}</span>
+          <span class="hero__brand">kubkic — weby, Python &amp; automatizace</span>
         </h1>
 
         <!-- Bio -->
@@ -1025,7 +1048,7 @@
         <div>
           <p style="font-family: var(--font-display); font-size: var(--text-lg); font-weight: 700;
                     margin-bottom: var(--space-1);">
-            kubkic<span style="color: var(--color-indigo);">.</span>dev
+            kubkic<span style="color: var(--color-indigo);">.</span>fun
           </p>
           <p style="font-size: var(--text-xs); color: var(--color-text-muted); font-family: var(--font-mono);">
             © 2024 Jakub Sedlák — Python Developer & AI Engineer

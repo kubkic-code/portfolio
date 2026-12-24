@@ -107,6 +107,47 @@ class PortfolioTestCase(unittest.TestCase):
         data = response.get_json()
         self.assertTrue(data.get("success"))
 
+    def test_seo_sitemap_xml(self):
+        """Ověří dostupnost a validitu XML v GET /sitemap.xml."""
+        import xml.etree.ElementTree as ET
+        response = self.client.get("/sitemap.xml")
+        self.assertEqual(response.status_code, 200)
+        self.assertIn("xml", response.content_type)
+        root = ET.fromstring(response.data.decode("utf-8"))
+        locs = [el.text for el in root.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
+        self.assertIn("https://kubkic.fun/", locs)
+
+    def test_seo_robots_txt(self):
+        """Ověří dostupnost a obsah GET /robots.txt."""
+        response = self.client.get("/robots.txt")
+        self.assertEqual(response.status_code, 200)
+        text = response.data.decode("utf-8")
+        self.assertIn("User-agent: *", text)
+        self.assertIn("Allow: /", text)
+        self.assertIn("Sitemap: https://kubkic.fun/sitemap.xml", text)
+
+    def test_seo_favicon_svg(self):
+        """Ověří dostupnost GET /favicon.svg."""
+        response = self.client.get("/favicon.svg")
+        self.assertEqual(response.status_code, 200)
+        self.assertIn("svg", response.content_type)
+
+    def test_seo_homepage_tags(self):
+        """Ověří canonical, meta robots, title, h1 a JSON-LD na homepage."""
+        import re
+        html = self.client.get("/").data.decode("utf-8")
+        self.assertIn('<html lang="cs"', html)
+        self.assertIn('<link rel="canonical" href="https://kubkic.fun/" />', html)
+        self.assertNotIn("noindex", html.lower())
+        self.assertNotIn("kubkic.dev", html)
+        self.assertEqual(html.count("<h1"), 1)
+        m = re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
+        self.assertIsNotNone(m)
+        ld = json.loads(m.group(1))
+        self.assertEqual(ld["@type"], "WebSite")
+        self.assertEqual(ld["name"], "kubkic")
+        self.assertEqual(ld["url"], "https://kubkic.fun/")
+
 
 if __name__ == "__main__":
     unittest.main()

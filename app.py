@@ -11,7 +11,7 @@ import io
 import json
 import os
 from pathlib import Path
-from flask import Flask, render_template, jsonify, request, abort
+from flask import Flask, render_template, jsonify, request, abort, send_from_directory
 from dotenv import load_dotenv
 
 # Force UTF-8 stdout na Windows (jinak padne pri tisku cestiny/emoji)
@@ -24,6 +24,7 @@ load_dotenv()  # Načte .env soubor (pro TELEGRAM_TOKEN atd.)
 
 BASE_DIR = Path(__file__).parent
 DATA_FILE = BASE_DIR / "portfolio_data.json"
+STATIC_DIR = BASE_DIR / "static"
 
 app = Flask(__name__)
 app.config["JSON_ENSURE_ASCII"] = False  # Správné kódování češtiny
@@ -100,6 +101,24 @@ def index():
         featured_projects=[p for p in data["projects"] if p.get("featured")],
         data_json=json.dumps(data, ensure_ascii=False),
     )
+
+
+@app.route("/sitemap.xml")
+def sitemap_xml():
+    """GET /sitemap.xml — XML sitemap pro vyhledávače."""
+    return send_from_directory(STATIC_DIR, "sitemap.xml", mimetype="application/xml")
+
+
+@app.route("/robots.txt")
+def robots_txt():
+    """GET /robots.txt — Pravidla pro procházení vyhledávači."""
+    return send_from_directory(STATIC_DIR, "robots.txt", mimetype="text/plain")
+
+
+@app.route("/favicon.svg")
+def favicon_svg():
+    """GET /favicon.svg — Ikona webu v kořenovém adresáři."""
+    return send_from_directory(STATIC_DIR / "assets", "favicon.svg", mimetype="image/svg+xml")
 
 
 @app.route("/api/data")
